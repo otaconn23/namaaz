@@ -1,0 +1,208 @@
+{
+  "sura": [
+    {
+      "name": "Aala",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Aala.mp3"
+    },
+    {
+      "name": "Ankabut",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Ankabut.mp3"
+    },
+    {
+      "name": "Burooj",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Burooj.mp3"
+    },
+    {
+      "name": "Dukhan",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Dukhan.mp3"
+    },
+    {
+      "name": "Fajr",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Fajr.mp3"
+    },
+    {
+      "name": "Fateha (with Baqarah 1-5)",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Fateha%20(with%20Baqarah%201-5).mp3"
+    },
+    {
+      "name": "Fath",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Fath.mp3"
+    },
+    {
+      "name": "Furqan",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Furqan.mp3"
+    },
+    {
+      "name": "Hamd (with translation)",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Hamd%20(with%20translation).mp3"
+    },
+    {
+      "name": "Ibrahim",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Ibrahim.mp3"
+    },
+    {
+      "name": "Ikhlas",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Ikhlas.mp3"
+    },
+    {
+      "name": "Insaan",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Insaan.mp3"
+    },
+    {
+      "name": "Jumah",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Jumah.mp3"
+    },
+    {
+      "name": "Lail",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Lail.mp3"
+    },
+    {
+      "name": "Maryam",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Maryam.mp3"
+    },
+    {
+      "name": "Muhammed",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Muhammed.mp3"
+    },
+    {
+      "name": "Mulk",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Mulk.mp3"
+    },
+    {
+      "name": "Muzammil",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Muzammil.mp3"
+    },
+    {
+      "name": "Naas",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Naas.mp3"
+    },
+    {
+      "name": "Naba",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Naba.mp3"
+    },
+    {
+      "name": "Qadar",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Qadar.mp3"
+    },
+    {
+      "name": "Qalam",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Qalam.mp3"
+    },
+    {
+      "name": "Rahman",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Rahman.mp3"
+    },
+    {
+      "name": "Ruum",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Ruum.mp3"
+    },
+    {
+      "name": "Saba",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Saba.mp3"
+    },
+    {
+      "name": "Shams",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Shams.mp3"
+    },
+    {
+      "name": "Waqiah",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Waqiah.mp3"
+    },
+    {
+      "name": "Yaseen",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Yaseen.mp3"
+    },
+    {
+      "name": "Yusuf (part 1)",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Yusuf%20(part%201).mp3"
+    },
+    {
+      "name": "Yusuf (part 2)",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/sura/Yusuf%20(part%202).mp3"
+    }
+  ],
+  "dua": [
+    {
+      "name": "Asr",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Asr.mp3"
+    },
+    {
+      "name": "Iftitah",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Iftitah.mp3"
+    },
+    {
+      "name": "Isha",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Isha.mp3"
+    },
+    {
+      "name": "Kumayl",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Kumayl.mp3"
+    },
+    {
+      "name": "Kumayl2",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Kumayl2.mp3"
+    },
+    {
+      "name": "Maghrib",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Maghrib.mp3"
+    },
+    {
+      "name": "Samaat",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Samaat.mp3"
+    },
+    {
+      "name": "Subh",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Subh.mp3"
+    },
+    {
+      "name": "Tawbah",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Tawbah.mp3"
+    },
+    {
+      "name": "Ziyarat-e-Waretha",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Ziyarat-e-Waretha.mp3"
+    },
+    {
+      "name": "Zuhr",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/dua/Zuhr.mp3"
+    }
+  ],
+  "adhan": [
+    {
+      "name": "1",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/1.mp3"
+    },
+    {
+      "name": "2",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/2.mp3"
+    },
+    {
+      "name": "3",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/3.mp3"
+    },
+    {
+      "name": "4",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/4.mp3"
+    },
+    {
+      "name": "5",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/5.mp3"
+    },
+    {
+      "name": "6",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/6.mp3"
+    },
+    {
+      "name": "7",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/7.mp3"
+    },
+    {
+      "name": "8",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/8.mp3"
+    },
+    {
+      "name": "9",
+      "url": "https://raw.githubusercontent.com/otaconn23/namaaz/main/adhan/9.mp3"
+    }
+  ]
+}
