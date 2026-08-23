@@ -10,7 +10,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 
 DOMAIN = "namaaz"
-PLATFORMS = ["select"]
+PLATFORMS = ["select", "number", "text"]
 MANIFEST_URL = "https://raw.githubusercontent.com/otaconn23/namaaz/main/manifest.json"
 
 _LOGGER = logging.getLogger(__name__)
