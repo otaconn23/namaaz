@@ -1,0 +1,9 @@
+{
+  "domain": "namaaz",
+  "name": "Namaaz Timer",
+  "codeowners": ["@otaconn23"],
+  "config_flow": true,
+  "documentation": "https://github.com/otaconn23/namaaz",
+  "iot_class": "cloud_polling",
+  "version": "1.0.0"
+}
